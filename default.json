@@ -6,6 +6,7 @@
   "internalChecksFilter": "strict",
   "dependencyDashboard": true,
   "labels": ["dependencies"],
+  "semanticCommits": "enabled",
   "packageRules": [
     {
       "description": "major は Dependency Dashboard で承認したときだけ PR にする",
