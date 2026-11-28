@@ -18,7 +18,8 @@ teamony-labs で共通に使う Renovate の設定。
 ## 何をするか
 
 - 時間を決めずに動き、公開から3日たった版だけを対象にする
-- minor と patch は1つの PR にまとめ、CI が通れば自動マージする。GitHub Actions は別の PR にまとめる
+- minor と patch はパッケージごとに PR を作り、CI が通れば自動マージする
+- lockfile を週1回作り直す PR を作る。これは自動マージしない
 - major は PR を作らず Dependency Dashboard に並べる。チェックを入れたものだけ PR になる
 
 CI のないリポジトリでは自動マージされず、PR が残る。

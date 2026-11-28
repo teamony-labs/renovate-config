@@ -6,6 +6,10 @@
   "internalChecksFilter": "strict",
   "dependencyDashboard": true,
   "labels": ["dependencies"],
+  "semanticCommits": "enabled",
+  "lockFileMaintenance": {
+    "enabled": true
+  },
   "packageRules": [
     {
       "description": "major は Dependency Dashboard で承認したときだけ PR にする",
@@ -13,18 +17,8 @@
       "dependencyDashboardApproval": true
     },
     {
-      "description": "minor と patch はまとめて、CI が通れば自動マージする",
+      "description": "minor と patch は CI が通れば自動マージする",
       "matchUpdateTypes": ["minor", "patch", "pin", "digest", "pinDigest"],
-      "groupName": "non-major dependencies",
-      "groupSlug": "non-major",
-      "automerge": true
-    },
-    {
-      "description": "GitHub Actions の更新はほかと分ける",
-      "matchManagers": ["github-actions"],
-      "matchUpdateTypes": ["minor", "patch", "pin", "digest", "pinDigest"],
-      "groupName": "github actions",
-      "groupSlug": "github-actions",
       "automerge": true
     },
     {
